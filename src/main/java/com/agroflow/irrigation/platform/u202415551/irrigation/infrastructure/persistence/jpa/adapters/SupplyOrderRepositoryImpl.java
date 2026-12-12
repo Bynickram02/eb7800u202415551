@@ -1,6 +1,6 @@
 package com.agroflow.irrigation.platform.u202415551.irrigation.infrastructure.persistence.jpa.adapters;
 
-import com.agroflow.irrigation.platform.u202415551.irrigation.domain.model.aggregates.SupplyOrder;
+import com.agroflow.irrigation.platform.u202415551.irrigation.domain.aggregates.SupplyOrder;
 import com.agroflow.irrigation.platform.u202415551.irrigation.domain.repositories.SupplyOrderRepository;
 import com.agroflow.irrigation.platform.u202415551.irrigation.infrastructure.persistence.jpa.assemblers.SupplyOrderPersistenceAssembler;
 import com.agroflow.irrigation.platform.u202415551.irrigation.infrastructure.persistence.jpa.repositories.SupplyOrderPersistenceRepository;

@@ -1,6 +1,6 @@
 package com.agroflow.irrigation.platform.u202415551.irrigation.infrastructure.persistence.jpa.entities;
 
-import com.agroflow.irrigation.platform.u202415551.irrigation.domain.model.valueobjects.OrderStatus;
+import com.agroflow.irrigation.platform.u202415551.irrigation.domain.valueobjects.OrderStatus;
 import com.agroflow.irrigation.platform.u202415551.shared.domain.model.valueobjects.VolumeUnit;
 import com.agroflow.irrigation.platform.u202415551.shared.infrastructure.persistence.jpa.entities.AuditableAbstractPersistenceEntity;
 import jakarta.persistence.*;
