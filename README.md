@@ -27,8 +27,17 @@ AgroFlow Platform is a RESTful API that manages water availability in supply sta
 2. Set `DATABASE_USER` and `DATABASE_PASSWORD` if they differ from `root` / `123456789`.
 3. Run `mvn spring-boot:run`.
 
+
+
 Swagger UI: `http://localhost:8080/swagger-ui/index.html`
 
+
+
+en el terminal:
+
+`./mvnw spring-boot:run`
+or
+`mvn spring-boot:run`
 ## Endpoints
 
 - `GET /api/v1/water-stations`
