@@ -3,7 +3,7 @@ package com.agroflow.irrigation.platform.u202415551.irrigation.application.inter
 import com.agroflow.irrigation.platform.u202415551.irrigation.application.commands.AssignOrderToWaterStationCommand;
 import com.agroflow.irrigation.platform.u202415551.irrigation.application.commands.SeedWaterStationsCommand;
 import com.agroflow.irrigation.platform.u202415551.irrigation.application.commandservices.WaterStationCommandService;
-import com.agroflow.irrigation.platform.u202415551.irrigation.domain.model.aggregates.WaterStation;
+import com.agroflow.irrigation.platform.u202415551.irrigation.domain.aggregates.WaterStation;
 import com.agroflow.irrigation.platform.u202415551.irrigation.domain.repositories.WaterStationRepository;
 import com.agroflow.irrigation.platform.u202415551.shared.application.result.ApplicationError;
 import com.agroflow.irrigation.platform.u202415551.shared.application.result.Result;
