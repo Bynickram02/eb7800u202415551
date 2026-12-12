@@ -1,6 +1,6 @@
 package com.agroflow.irrigation.platform.u202415551.irrigation.infrastructure.persistence.jpa.adapters;
 
-import com.agroflow.irrigation.platform.u202415551.irrigation.domain.model.aggregates.WaterStation;
+import com.agroflow.irrigation.platform.u202415551.irrigation.domain.aggregates.WaterStation;
 import com.agroflow.irrigation.platform.u202415551.irrigation.domain.repositories.WaterStationRepository;
 import com.agroflow.irrigation.platform.u202415551.irrigation.infrastructure.persistence.jpa.assemblers.WaterStationPersistenceAssembler;
 import com.agroflow.irrigation.platform.u202415551.irrigation.infrastructure.persistence.jpa.repositories.WaterStationPersistenceRepository;

@@ -2,7 +2,7 @@ package com.agroflow.irrigation.platform.u202415551.irrigation.application.inter
 
 import com.agroflow.irrigation.platform.u202415551.irrigation.application.commands.RegisterSupplyOrderCommand;
 import com.agroflow.irrigation.platform.u202415551.irrigation.application.commandservices.SupplyOrderCommandService;
-import com.agroflow.irrigation.platform.u202415551.irrigation.domain.model.aggregates.SupplyOrder;
+import com.agroflow.irrigation.platform.u202415551.irrigation.domain.aggregates.SupplyOrder;
 import com.agroflow.irrigation.platform.u202415551.irrigation.domain.repositories.SupplyOrderRepository;
 import com.agroflow.irrigation.platform.u202415551.irrigation.domain.repositories.WaterStationRepository;
 import com.agroflow.irrigation.platform.u202415551.shared.application.result.ApplicationError;
